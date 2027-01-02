@@ -1,35 +1,22 @@
-# Ank Shastra Store — ankshastra.store
+# Business Vastu Guide — ankshastra.store
 
-Static Gujarati sales landing page for RK Digital Store, using a light ivory / maroon / gold theme.
+Gujarati sales landing page for **ધંધા-દુકાન વાસ્તુ ગાઈડ + મફત વેપારી બોનસ કિટ**.
 
-## Files
-- `index.html` — landing page
-- `style.css` — responsive styling
-- `script.js` — InitiateCheckout event on checkout CTA
-- `assets/images/` — supplied 11 WebP images
-- `privacy.html`, `terms.html`, `disclaimer.html` — Gujarati legal pages
+## Tracking
+- Dedicated Business Vastu Meta Pixel / Dataset ID: `25669468292710275`
+- Landing page fires `PageView`.
+- Checkout CTA is wired to fire `InitiateCheckout` after the checkout URL is configured.
+- Do not fire `Purchase` from the landing-page button. Configure Purchase only in the payment provider after successful payment and verify event deduplication.
 
-## Meta tracking
-- Dataset / Pixel ID: `1001338656167248`
-- Landing page sends `PageView`.
-- Checkout CTA sends `InitiateCheckout`.
-- **Do not add a Purchase event to this website's button.** SuperProfile should send Purchase only after successful payment. Configure the same Pixel ID in SuperProfile and enable CAPI there; verify deduplication with a real test payment before ads.
+## Before launch
+1. Add the actual SuperProfile checkout URL in `script.js` and update CTA links/behavior.
+2. Confirm the ₹199 price and both PDF files are attached to the checkout product.
+3. Configure the checkout delivery to provide the main guide and 15-page merchant bonus kit.
+4. Add the same Pixel ID to the checkout provider and test PageView, InitiateCheckout and a successful Purchase.
+5. Verify legal/support details and mobile layout on the live domain.
 
-## Checkout
-`https://superprofile.bio/vp/ankshstraebook` (all purchase CTAs link directly here)
+## Product claims
+The guide is described as 128 pages, covers 14 business types and includes 15 common business issues. The bonus kit is 15 pages. Vastu is described as traditional belief-based information; no business or financial outcome is guaranteed.
 
 ## Deploy
-Upload the contents of this folder to the root of the GitHub repository connected to `ankshastra.store` hosting. Ensure `index.html` is at the repository root. Configure the custom domain in your hosting provider and enable HTTPS.
-
-## Before launching ads
-1. Confirm the checkout price and bonus details in SuperProfile.
-2. Add the Pixel ID in SuperProfile tracking settings.
-3. Test PageView and InitiateCheckout in Meta Events Manager.
-4. Complete a controlled successful payment and verify one deduplicated Purchase in Meta and one Paid Order in SuperProfile.
-5. Review privacy, terms, disclaimer and contact/support details.
-
-## Conversion page updates
-- Light ivory / maroon / gold visual theme.
-- Actual page previews rendered from the supplied 60-page ebook (pages 10, 39, 43, 52, 54).
-- Header, hero, preview, main purchase, and mobile sticky CTAs all link directly to SuperProfile checkout.
-- No invented testimonials, fake countdown, or unsupported guaranteed-results claims.
+Publish the repository root to the hosting connected to `ankshastra.store`. Ensure HTTPS is active.
