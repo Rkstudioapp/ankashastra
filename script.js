@@ -65,7 +65,11 @@ const CHECKOUT_URL = "https://superprofile.bio/vp/businessvastuguide";
 
   function initCheckoutButtons() {
     var buttons = document.querySelectorAll("[data-checkout-cta]");
+    var url = (CHECKOUT_URL || "").trim();
     for (var i = 0; i < buttons.length; i++) {
+      if (buttons[i].tagName === "A" && url && url !== PLACEHOLDER) {
+        buttons[i].setAttribute("href", url);
+      }
       buttons[i].addEventListener("click", handleCheckoutClick);
     }
 

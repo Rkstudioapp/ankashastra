@@ -308,6 +308,15 @@ button {
   color: var(--text-muted);
 }
 
+.section-cta {
+  margin-top: 28px;
+  text-align: center;
+}
+
+.section-cta .digital-note {
+  text-align: center;
+}
+
 /* Section Layout */
 .section {
   padding: 48px 0;
