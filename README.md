@@ -3,7 +3,7 @@
 Gujarati sales landing page for **ધંધા-દુકાન વાસ્તુ ગાઈડ + મફત વેપારી બોનસ કિટ**.
 
 ## Tracking
-- Dedicated Business Vastu Meta Pixel / Dataset ID: `25669468292710275`
+- Dedicated Business Vastu Meta Pixel / Dataset ID: `1001338656167248`
 - Landing page fires `PageView`.
 - Checkout CTA is wired to fire `InitiateCheckout` after the checkout URL is configured.
 - Do not fire `Purchase` from the landing-page button. Configure Purchase only in the payment provider after successful payment and verify event deduplication.
